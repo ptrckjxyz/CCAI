@@ -1,0 +1,533 @@
+/*====================================================
+    CCAI ATTENDANCE MANAGEMENT SYSTEM
+    PREMIUM DESIGN SYSTEM
+====================================================*/
+
+:root{
+
+    --primary:#003B73;
+    --primary-light:#0057B8;
+    --primary-dark:#00254A;
+
+    --accent:#0A84FF;
+
+    --success:#2FBF71;
+    --warning:#F4B740;
+    --danger:#E5484D;
+
+    --background:#EEF6FC;
+
+    --surface:#FFFFFF;
+
+    --surface2:#F9FCFF;
+
+    --text:#223548;
+    --subtitle:#6F8193;
+
+    --border:#E5EDF5;
+
+    --radius:24px;
+
+    --transition:.30s ease;
+
+    --shadow-sm:
+            0 8px 20px rgba(0,0,0,.05);
+
+    --shadow:
+            0 20px 50px rgba(0,45,100,.10);
+
+    --shadow-lg:
+            0 30px 70px rgba(0,45,100,.16);
+
+}
+
+/*================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--background);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+}
+
+/*================================*/
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+button{
+
+    font-family:'Poppins',sans-serif;
+
+    cursor:pointer;
+
+    border:none;
+
+    outline:none;
+
+    transition:var(--transition);
+
+}
+
+input,
+select,
+textarea{
+
+    font-family:'Poppins',sans-serif;
+
+    outline:none;
+
+}
+
+/*================================
+        PAGE
+================================*/
+
+.page{
+
+    width:min(1450px,94%);
+
+    margin:auto;
+
+    padding:35px 0;
+
+}
+
+/*================================
+        GLASS CARD
+================================*/
+
+.card{
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.65);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/*================================
+        TITLES
+================================*/
+
+.section-title{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.section-subtitle{
+
+    margin-top:6px;
+
+    color:var(--subtitle);
+
+}
+
+/*================================
+        BUTTONS
+================================*/
+
+.primary-btn{
+
+    background:linear-gradient(
+            135deg,
+            var(--primary),
+            var(--primary-light)
+    );
+
+    color:white;
+
+    padding:14px 28px;
+
+    border-radius:16px;
+
+    font-weight:600;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+            0 12px 30px rgba(0,87,184,.28);
+
+}
+
+.secondary-btn{
+
+    background:white;
+
+    border:2px solid var(--border);
+
+    color:var(--primary);
+
+    padding:14px 28px;
+
+    border-radius:16px;
+
+    font-weight:600;
+
+}
+
+.secondary-btn:hover{
+
+    border-color:var(--primary-light);
+
+}
+
+.danger-btn{
+
+    background:var(--danger);
+
+    color:white;
+
+    padding:14px 28px;
+
+    border-radius:16px;
+
+}
+
+/*================================
+        INPUTS
+================================*/
+
+.input{
+
+    width:100%;
+
+    height:56px;
+
+    padding:0 18px;
+
+    border-radius:16px;
+
+    border:2px solid var(--border);
+
+    background:white;
+
+    transition:.25s;
+
+}
+
+.input:focus{
+
+    border-color:var(--primary-light);
+
+    box-shadow:
+
+            0 0 0 4px rgba(0,87,184,.08);
+
+}
+
+/*================================
+        BADGES
+================================*/
+
+.badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.badge-success{
+
+    background:#E8F8EF;
+
+    color:var(--success);
+
+}
+
+.badge-warning{
+
+    background:#FFF7E5;
+
+    color:#D78B00;
+
+}
+
+.badge-danger{
+
+    background:#FFECEC;
+
+    color:var(--danger);
+
+}
+
+/*================================
+        TABLES
+================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#EDF6FF;
+
+}
+
+th{
+
+    padding:18px;
+
+    text-align:left;
+
+    color:var(--primary);
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+td{
+
+    padding:18px;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:#F8FBFE;
+
+}
+
+/*================================
+        STATS CARD
+================================*/
+
+.stat-card{
+
+    background:linear-gradient(
+            135deg,
+            white,
+            #F8FCFF
+    );
+
+    border-radius:24px;
+
+    padding:28px;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+/*================================
+        ANIMATION
+================================*/
+
+.fade{
+
+    animation:fade .5s ease;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(18px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+
+/*================================
+        BACKGROUND
+================================*/
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-10;
+
+}
+
+.blob{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    opacity:.15;
+
+    animation:float 10s ease-in-out infinite alternate;
+
+}
+
+.blob1{
+
+    width:420px;
+    height:420px;
+
+    background:#0057B8;
+
+    left:-160px;
+    top:-120px;
+
+}
+
+.blob2{
+
+    width:320px;
+    height:320px;
+
+    background:#7FC8FF;
+
+    right:-120px;
+    bottom:-100px;
+
+}
+
+.blob3{
+
+    width:260px;
+    height:260px;
+
+    background:#003B73;
+
+    left:45%;
+    bottom:-120px;
+
+}
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(35px);
+
+    }
+
+}
+
+/*================================
+        SCROLLBAR
+================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF4FA;
+
+}
+
+/*================================
+        RESPONSIVE
+================================*/
+
+@media(max-width:1000px){
+
+    .page{
+
+        width:95%;
+
+    }
+
+}
